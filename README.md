@@ -199,5 +199,5 @@ This project is intended for educational and learning purposes.
 
 **Lokesh Gupta**
 
-- GitHub: [https://github.com/your-username](https://github.com/LokeshG02)
-- LinkedIn: [https://linkedin.com/in/your-profile](https://www.linkedin.com/in/lokeshguptapro/)
+- GitHub: [https://github.com/LokeshG02](https://github.com/LokeshG02)
+- LinkedIn: [https://linkedin.com/in/lokeshguptapro](https://www.linkedin.com/in/lokeshguptapro/)
